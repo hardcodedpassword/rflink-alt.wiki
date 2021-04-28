@@ -12,7 +12,7 @@ When connected and powered on the RFLink-alt will prompt:
 `i:Pulse timebase/unit is 10 microseconds`
 `i:https://github.com/hardcodedpassword/rflink-alt/`
 
-# Receiving
+# Receiving / Sniffing
 When RFLink-alt receives a valid message it will output it to the COM port and it will show up in your terminate program. 
 * syntax: r:[number of pulses],[pulsetime*10 microseconds]*
 * Example: `r:20,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30`
@@ -23,6 +23,8 @@ To retransmit/copy this message use the "t" command.
 * Syntax: t:[number of times to send],[pause in between messages (milliseconds)],[pulsetime*10 microseconds]*
 * Example: `t:1,1,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30`
 
+# Retransmissions
+In 433Mhz communications it is common practice to repeat a message several times since there is no guarantee that a message actually arrives correctly. Therefor if you are sniffing 433Mhz you will see these retransmission in your terminal program printed. And likewise, when copying and retransmitting a message you should transit it multiple times. For this purpose the "t:" command has a `number of times to send` and p`ause in between messages` parameter.
 
 
 
