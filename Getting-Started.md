@@ -9,7 +9,9 @@ Syntax:
 When connected and powered on the RFLink-alt will prompt:
 
 `i:RFLink-alt v0.0.4`
+
 `i:Pulse timebase/unit is 10 microseconds`
+
 `i:https://github.com/hardcodedpassword/rflink-alt/`
 
 # Receiving / Sniffing
