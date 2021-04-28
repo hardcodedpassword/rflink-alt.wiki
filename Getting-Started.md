@@ -24,7 +24,7 @@ To retransmit/copy this message use the "t" command.
 * Example: `t:1,1,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30,10,30`
 
 # Retransmissions
-In 433Mhz communications it is common practice to repeat a message several times since there is no guarantee that a message actually arrives correctly. Therefor if you are sniffing 433Mhz you will see these retransmission in your terminal program printed. And likewise, when copying and retransmitting a message you should transit it multiple times. For this purpose the "t:" command has a `number of times to send` and p`ause in between messages` parameter.
+In 433Mhz communications it is common practice to repeat a message several times since there is no guarantee that a message actually arrives correctly. Therefor if you are sniffing 433Mhz you will see these retransmission in your terminal program printed. And likewise, when copying and retransmitting a message you should transit it multiple times. For this purpose the "t:" command has a `number of times to send` and `pause in between messages` parameter.
 
 
 
