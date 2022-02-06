@@ -46,3 +46,18 @@ At this moment I am assuming it will transmit the same messages used for soundin
 
 # Learn button
 At this moment unclear how the Learn button functions after the smoke alarms have been paired previously. 
+
+
+From the manual, in Dutch:
+WERKING/INSTALLATIE
+- Controleer elk geplaatst apparaat door enkele seconden op de testknop (d) te drukken (5). Als het alarm hoorbaar is de knop loslaten. Het geluid stopt na enkele seconden automatisch. U weet nu dat het apparaat normaal functioneert.
+- De werking van de zender berust op het “master en slave” principe. Bepaal nu welke melder “master” is, alle overige melders dienen dan als “slaves” ingesteld te worden.
+- Wij adviseren het aanmelden uit te voeren met alle melders bij elkaar op een tafel.
+- Druk een aantal keer bij de “master” op de LEARN knop (e) tot de indicatie led groen oplicht. (6)
+- Druk een (aantal) keer bij alle “slaves” de LEARN knop (e) in. Deze moeten allemaal rood oplichten.
+- Houd nu voor dat de “master”/”slave” leds doven(+/- 20sec) bij de “master” de testknop (d) ingedrukt tot alle “slaves” ook een alarm signaal geven.
+- Direct na installatie de test uitvoeren, druk op 1 melder de testknop in (het maakt niet uit of dit de “master” of een “slave” is).
+Het alarm signaal klinkt en de LEARN indicatie led flitst rood. Bij alle overige apparaten klinkt het signaal en flitst de LEARN indicatie led groen.
+
+HET MAKEN VAN EEN GROTE GROEP
+Als 20 seconden te kort blijkt om het door u gewenste aantal apparaten op elkaar aan te melden maak allereerst een groep. Deze groep kunt u uitbreiden door extramelder in te stellen als “slave”, wanneer u nu bij een willekeurig apparaat uit de bestaande groep de testknop ingedrukt houdt tot alle andere melders reageren zullen de extra melders in de groep opgenomen worden.
