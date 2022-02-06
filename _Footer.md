@@ -6,6 +6,7 @@ The Elro FA20RF is a low budget smoke detector equipped with 433Mhz Transceiver.
 
 Each FA20RF has a unique ID. You will need to figure this out. The id is 24 bits / 3 bytes like: 1A3B5C.
 
+
 # Sounding the alarm
 Its possible to trigger the alarm using the RFLINK-ALT, This allows for the FA20RF to be used as an alarm.
 
@@ -39,4 +40,9 @@ Turning the alarm ON for this device:
 t:10,20,300,78,780,156,78,156,78,156,78,156,78,156,78,156,78,156,78,274,780,274,78,274,78,274,78,274,78,274,78,274,78,274,78,274,8,274,78,156,78,156,78,156,78,274,78,156,78,156,78,274,78
 
 # Receiving Smoke alert
-Need to figure out how this works, at this moment I am assuming it will transmit a message like above.
+When the alarm is triggered by smoke, capture the messages in RFLINK-ALT and decode the device ID as shown below.
+
+At this moment I am assuming it will transmit the same messages used for sounding the alarm.
+
+# Learn button
+At this moment unclear how the Learn button functions after the smoke alarms have been paired previously. 
