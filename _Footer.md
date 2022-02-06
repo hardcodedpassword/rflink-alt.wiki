@@ -1,5 +1,7 @@
 Elro FA20RF Smoke detector/alarm
 
+** Note that the exact timing parameters need to be figured out **
+
 The Elro FA20RF is a low budget smoke detector equipped with 433Mhz Transceiver. When it detects smoke it will transmit a message. You can also trigger its alarm by sending a message using the RFLink-alt.
 
 Each FA20RF has a unique ID. You will need to figure this out. The id is 24 bits / 3 bytes like: 1A3B5C.
